@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>منصة الكوثر — دليل تصميم وتنسيق الإعلانات الاحترافية</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#a7f2fc; --accent:#fdedf6; --olive:#556B2F; --brown:#5C4033;
+      --card:rgba(199, 255, 255, 0.94); --muted:#6f6b63;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:'Cairo',sans-serif; background:linear-gradient(180deg,var(--bg),#50fcb4);
+      color:var(--olive); line-height:1.8; -webkit-font-smoothing:antialiased; padding-bottom:80px;
+    }
+    .wrap{max-width:1100px;margin:28px auto;padding:20px}
+    header.hero{
+      display:grid; grid-template-columns:1fr auto; gap:18px;
+      background:linear-gradient(135deg, rgba(92,64,51,0.05), rgba(85,107,47,0.02));
+      padding:28px; border-radius:14px; box-shadow:0 10px 30px rgba(92,64,51,0.06); align-items:center;
+    }
+    .title{margin:0}
+    h1.platform{font-size:36px;color:var(--brown);margin:0;font-weight:800}
+    p.tag{margin:6px 0 0 0;color:var(--brown);font-weight:700}
+    .lead{margin-top:12px;background:var(--card);padding:14px;border-radius:10px;color:var(--olive)}
+    .cta{display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+    .cta .badge{background:var(--accent);padding:10px 14px;border-radius:10px;font-weight:800;color:var(--brown)}
+    .cta .btn{background:transparent;border:2px solid rgba(92,64,51,0.12);padding:10px 16px;border-radius:10px;font-weight:700;cursor:pointer}
+    nav.toc{margin:18px 0;display:flex;flex-wrap:wrap;gap:8px}
+    .toc a{background:#bcf79c;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--olive);box-shadow:0 6px 18px rgba(92,64,51,0.04)}
+    .accordion{margin:20px 0;border-radius:12px;overflow:hidden;box-shadow:0 8px 28px rgba(92,64,51,0.07)}
+    details{background:var(--card);padding:18px;border-bottom:1px solid rgba(0,0,0,0.04)}
+    details summary{cursor:pointer;font-weight:800;color:var(--brown);outline:none;font-size:18px}
+    details[open] summary{color:var(--olive)}
+    .section-body{margin-top:12px;color:#23331f}
+    .img-sample{width:100%;border-radius:10px;margin:12px 0;box-shadow:0 8px 24px rgba(0,0,0,0.06)}
+    .two-cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .small{font-size:14px;color:var(--muted)}
+    iframe{width:100%;height:620px;border:none;border-radius:10px;margin-top:12px;box-shadow:0 6px 22px rgba(0,0,0,0.05)}
+    footer{margin-top:28px;text-align:center;color:var(--olive);font-size:14px;padding-top:12px;border-top:1px dashed rgba(85,107,47,0.06)}
+    ul.check{padding-right:18px}
+    code.k{background:rgba(0,0,0,0.04);padding:2px 6px;border-radius:6px}
+    @media(max-width:860px){.two-cols{grid-template-columns:1fr} header.hero{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <!-- Header -->
+    <header class="hero" role="banner" aria-label="مقدمة منصة الكوثر">
+      <div>
+        <h1 class="platform">منصة الكوثر</h1>
+        <p class="tag">دليل عملي ومُفصّل لتصميم وتنسيق الإعلانات على منصات التواصل الإجتماعي.</p>
+        <div class="lead">
+          هذه الصفحة تحتوى على خلاصة بحث معمق في مجال تحسين الإعلانات وتطوير أدواتها، وجعل الإعلانات إحترافية، وذات طابع جديد ومميز، وعندها جذب كبير للجمهور، وجعلهم يستمرون في مشاهدة الإعلان او المنتج وعدم الخروج منه، وقدرة على إقناعهم بشراء المنتج، وعندنا خدمة على موقع خمسات لتصميم إعلانات وفق هذه المعايير، هيا إحظى بإعلان إحترافي وفريد منا😊. للتواصل: <a href="mailto:alkawthar1for2prof3ads@gmail.com" style="color:var(--brown);font-weight:800;text-decoration:none">alkawthar1for2prof3ads@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="cta" role="navigation" aria-label="روابط سريعة">
+        <div class="badge">اعلانك علينا</div>
+        <button class="btn" onclick="document.getElementById('tips').scrollIntoView({behavior:'smooth'})">ابدأ بالنصائح العملية</button>
+        <div class="small">الصفحة طويلة لكن مبسطة — تصفح وفق فهرس الأقسام.</div>
+        <div class="small">نتمنى لك تجربة تصفح ممتعة ومفيدة🥰</div>
+      </div>
+    </header>
+
+
+
+
+
+
+
+
+
+    <!-- Table of contents -->
+    <nav class="toc" aria-label="محتويات الصفحة">
+        <a href="#intro">المقدمة</a>
+        <a href="#idea">فكرة البحث</a>
+        <a href="#problem">مشكلة البحث</a>
+        <a href="#importance">أهمية البحث</a>
+        <a href="#objectives">أهداف البحث</a>
+        <a href="#questions">أسئلة البحث</a>
+        <a href="#method">المنهجية</a>
+        <a href="#theory">الإطار النظري</a>
+        <a href="#designsys">تصميم النظام</a>
+        <a href="#tips">نصائح عملية</a>
+        <a href="#tools">الأدوات</a>
+        <a href="#data">جمع البيانات</a>
+        <a href="#analysis">التحليل</a>
+        <a href="#results">النتائج والتوصيات</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+  
+      <!-- Accordion with long content (sections) -->
+      <div class="accordion">
+  
+        <!-- 1 Introduction -->
+        <details id="intro">
+          <summary>المقدمة</summary>
+          <div class="section-body">
+            <p>في العصر الرقمي الراهن، أصبحت منصات التواصل الاجتماعي جزءًا لا يتجزأ من حياة الملايين. هذا التحول جعل من هذه المنصات ساحة رئيسية للإعلان والتسويق، إلا أنّ الكمّ الهائل من المحتوى جعل المنافسة شديدة، فباتت الحاجة ماسة إلى أدوات ومناهج تصميم تُعيد للإعلان قدرته على الجذب والإقناع.</p>
+            <p>يهدف هذا المشروع إلى تطوير أدوات عملية لتصميم وتنسيق المحتوى الإعلاني بحيث يكون مرئيًا، جاذبًا، وقابلًا للقياس، لا سيما لأصحاب المشاريع الصغيرة والمعلنين الذين يحتاجون لنتائج سريعة وفعّالة.</p>
+          </div>
+        </details>
+  
+        <!-- 2 Idea -->
+        <details id="idea">
+          <summary>فكرة البحث — الحل المقترح</summary>
+          <div class="section-body">
+            <p>تركز الفكرة على إنشاء منصة وأدوات تساعد المستخدمين على إنتاج إعلانات جذابة بصريًا وكتابيًا من دون حاجة لخبرة تقنية عالية. تشمل الفكرة: قوالب ذكية، مولد نصوص إعلانية مقنعة، متوافق مع مقاسات المنصات المختلفة، وإمكانية اختبار A/B مدمج لقياس الأداء.</p>
+            <p>كما يتم اقتراح دمج عناصر ذكية مدعومة بالذكاء الاصطناعي لتحليل بيانات الجمهور واقتراح تكوينات تصميمية تسهّل صنع إعلانات مُوقَّعة وفعّالة.</p>
+          </div>
+        </details>
+  
+        <!-- 3 Problem -->
+        <details id="problem">
+          <summary>مشكلة البحث</summary>
+          <div class="section-body">
+            <p>المشكلات الأساسية التي رصدها المشروع:</p>
+            <ul class="check">
+              <li>ضعف التفاعل مع الإعلانات التقليدية نتيجة التصاميم الرتيبة.</li>
+              <li>اعتماد مصممين على أدوات قديمة أو قوالب لا تناسب السلوك الحديث للمستخدم.</li>
+              <li>صعوبة إنتاج محتوى جذاب بسرعة وبموارد محدودة.</li>
+              <li>قلة استخدام التحليلات والذكاء الاصطناعي لتحسين التصميم.</li>
+              <li>تزايد ظاهرة التكرار في الإعلانات (Ad Fatigue) مما يقلل من جودة النتائج.</li>
+            </ul>
+          </div>
+        </details>
+  
+        <!-- 4 Importance -->
+        <details id="importance">
+          <summary>أهمية البحث</summary>
+          <div class="section-body">
+            <p><strong>أهمية علمية:</strong> يثري البحث مجال التسويق الرقمي بتصورات جديدة لدمج الذكاء الاصطناعي والتحليل في أدوات التصميم.</p>
+            <p><strong>أهمية تطبيقية:</strong> يمكّن الشركات الصغيرة والأفراد من إنتاج إعلانات احترافية دون تكاليف باهظة.</p>
+            <p><strong>أهمية اقتصادية واجتماعية:</strong> يساهم في تحسين فعالية الحملات التسويقية، ودعم المشاريع الناشئة وزيادة فرص الوصول إلى الأسواق.</p>
+          </div>
+        </details>
+  
+        <!-- 5 Objectives -->
+        <details id="objectives">
+          <summary>أهداف البحث</summary>
+          <div class="section-body">
+            <ol>
+              <li>تطوير منصة تساعد على إنتاج إعلانات جذابة بصريًا ومقنعة نصيًا.</li>
+              <li>تحسين جودة المحتوى الإعلاني ورفع معدلات التفاعل والتحويل.</li>
+              <li>توفير قوالب وأدوات ذكية متكاملة لكل منصة (فيسبوك، إنستغرام، تيك توك..).</li>
+              <li>دمج آليات قياس مثل A/B ولوحات عرض تفاعلية لتحسين القرارات.</li>
+              <li>تيسير تجربة التصميم للمبتدئين دون التضحية بالجودة.</li>
+            </ol>
+          </div>
+        </details>
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- 6 Research Questions -->
+      <details id="questions">
+        <summary>أسئلة البحث</summary>
+        <div class="section-body">
+          <ol>
+            <li>ما العوامل الأساسية التي تؤثر في جاذبية الإعلان الرقمي؟</li>
+            <li>ما نقاط الضعف في أدوات التصميم الحالية؟</li>
+            <li>كيف يمكن تطوير أدوات تساعد على التنوع الإبداعي وتقليل التكرار؟</li>
+            <li>ما أثر أدوات التصميم المطورة على معدلات النقر والتفاعل؟</li>
+            <li>كيف يمكن قياس فعالية الأدوات الجديدة مقارنة بالأساليب التقليدية؟</li>
+          </ol>
+        </div>
+      </details>
+
+      <!-- 7 Methodology -->
+      <details id="method">
+        <summary>المنهجية — طريقة العمل</summary>
+        <div class="section-body">
+          <p>اعتمد المشروع على مزيج من المنهج الوصفي، التحليلي، والتطبيقي. شمل ذلك:</p>
+          <ul class="check">
+            <li>جمع بيانات أولية عبر استبيانات ومقابلات.</li>
+            <li>تحليل محتوى إعلانات سابقة عبر أدوات قياس مثل Eye-tracking وA/B.</li>
+            <li>بناء نموذج تطبيقي (صفحة ويب وخدمة على خمسات) لاختبار الأدوات.</li>
+            <li>تحليل نتائج التجربة وقياس مؤشرات الأداء.</li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- 8 Theoretical Framework -->
+      <details id="theory">
+        <summary>الإطار النظري والدراسات السابقة</summary>
+        <div class="section-body">
+          <p>استند البحث إلى مجموعة من الدراسات التي تشير إلى أهمية العناصر البصرية (الألوان، الحركة، الموقع) والمحتوى النصي في جذب انتباه المستخدمين. كما راجع الباحث عددًا من أعمال تتناول أثر الإبداع التفاعلي والذكاء الاصطناعي في تحسين فعالية الإعلانات الرقمية.</p>
+          <p>من أهم النتائج المستخلصة: وجود علاقة وثيقة بين التناسق البصري والقدرة على تذكر العلامة التجارية، وأن نماذج AIDA ومقاييس القياس الرقمية تساعد في تصميم حملات أكثرة تأثيرًا.</p>
+        </div>
+      </details>
+
+      <!-- 9 System Design -->
+      <details id="designsys">
+        <summary>تصميم النظام والنموذج المقترح</summary>
+        <div class="section-body">
+          <p>تم اقتراح نظام ثلاثي الطبقات (Presentation / Application / Data) مع محرك تحليلي يمر بالخطوات التالية:</p>
+          <ol>
+            <li>إدخال البيانات ومعالجتها (تنظيف، توحيد، تصحيح).</li>
+            <li>محرك تحليلي يطبق خوارزميات تصنيف وتجميع وانحدار لاستخراج استنتاجات سلوكية.</li>
+            <li>قاعدة بيانات منظمة لتخزين النماذج والنتائج.</li>
+            <li>لوحة عرض تفاعلية تسمح للمستخدم برؤية مقاييس الأداء والاقتراحات التصميمية.</li>
+          </ol>
+          <p>كما اشتمل التصميم على مخططات UML لحالات الاستخدام، النشاط، الفئات، والتسلسل لإيضاح التفاعل بين المستخدم والنظام.</p>
+        </div>
+      </details>
+
+      <!-- 10 Tips (open by default as requested) -->
+      <details id="tips" open>
+        <summary>نصائح عملية مُفصّلة (خطوة بخطوة)</summary>
+        <div class="section-body">
+          <p>هذا القسم هو جوهر التطبيق العملي — مجموعة نصائح مُنظّمة قابلة للتنفيذ فورًا:</p>
+
+          <h3>أ. اجذب الانتباه في أول 3 ثوانٍ</h3>
+          <p>ابدأ بصورة قوية أو عنوانًا يثير الفضول. المناطق البصرية ذات التأثير هي الزوايا العليا والوسط. استخدم حركة خفيفة أو عنصر بصري غير متوقع ليجبر المستخدم على التوقف.</p>
+
+          <h3>ب. وضّح الفائدة فورًا</h3>
+          <p>لا تركز على ميزات المنتج فحسب — بل اذكر الفائدة المباشرة للعميل: "وفر وقتك"، "زد مبيعاتك"، "تجربة مجانية". الفائدة تبيع أسرع من الوصف.</p>
+
+          <h3>ج. CTA واضح ومقنع</h3>
+          <p>ضع دعوة بسيطة وحثّة: "اطلب الآن" أو "احصل على خصم". ضع الزر بلون متباين واحرص أن يكون حجمه مناسبًا للضغط على الجوال.</p>
+
+          <h3>د. اختبر تصميمك (A/B)</h3>
+          <p>جرّب عنوانين، صورتين، وأزرار بألوان مختلفة. اجعل كل اختبار يغيّر متغيرًا واحدًا فقط حتى تستطيع تتبع تأثيره الحقيقي.</p>
+
+          <h3>هـ. اعتمد القوالب الذكية</h3>
+          <p>جهّز مجموعة قوالب لكل منصة (Stories, Reels, Feed) بحيث تُنتج الإعلانات بسرعة مع المحافظة على الهوية.</p>
+
+          <h3>و. استخدام المشاعر والحكاية</h3>
+          <p>الرسائل التي تلمس مشاعر الجمهور (الفرح، الأمان، الحنين) تزيد التفاعل. لكن احرص على أن تكون النغمة مناسبة للعلامة والسياق.</p>
+
+
+
+
+
+
+
+
+
+          <h3>ز. البيانات والتكييف المستمر</h3>
+          <p>اجمع بيانات التفاعل وطبّق التعديلات بناءً عليها، فالتحسين المستمر أفضل من إنتاج إعلان "مثالي" لمرة واحدة.</p>
+
+          <p class="small">تذكير عملي: صِغ نص الإعلان بوضوح، اختبره مع جمهور صغير أولًا، ثم وسّعه تدريجيًا بعد قياس الأداء.</p>
+        </div>
+      </details>
+
+      <!-- 11 Images & Media examples -->
+      <details>
+        <summary>أمثلة بصرية ونماذج إعلانات (صور مباشرة)</summary>
+        <div class="section-body">
+          <p>فيما يلي أمثلة إعلانية تعرض أسلوبًا عصريًا وجذابًا — هذه الصور هي نماذج لطرق العرض والتوازن البصري التي نوصي بها.</p>
+          <!-- Sample images (hosted externally) -->
+          <img src="https://i.ibb.co/5YyMthz/ad1.jpg" alt="نموذج اعلان 1" class="img-sample">
+          <img src="https://i.ibb.co/YTrhNVC/ad2.jpg" alt="نموذج اعلان 2" class="img-sample">
+          <img src="https://i.ibb.co/NKqThSt/ad3.jpg" alt="نموذج اعلان 3" class="img-sample">
+          <p class="small">ملاحظة: يمكن استبدال هذه الصور بصورك الأصلية أو بصور مُخصّصة تُظهر المنتج في سياقه الطبيعي.</p>
+        </div>
+      </details>
+
+      <!-- 12 Tools -->
+      <details id="tools">
+        <summary>الأدوات والتقنيات الموصى بها</summary>
+        <div class="section-body">
+          <p>أدوات التصميم: <strong>Photoshop, Figma, Canva</strong>. أدوات التحليل: <strong>Google Analytics, Power BI, Excel</strong>. أدوات جمع البيانات: <strong>Google Forms, Typeform</strong>. للتنفيذ وبيع الخدمة: <strong>خمسات</strong>.</p>
+          <p>كذلك نقترح دمج أدوات ذكية للتوصية بالقوالب والنسخ النصية (نماذج مبنية على قواعد بيانات الأداء والذكاء الاصطناعي).</p>
+        </div>
+      </details>
+
+      <!-- 13 Data collection -->
+      <details id="data">
+        <summary>طرق جمع البيانات والاستبيانات</summary>
+        <div class="section-body">
+          <p>تعتمد الدراسة على مصدرين رئيسيين:</p>
+          <ol>
+            <li>البيانات الأولية: استبيانات إلكترونية، مقابلات شبه مهيكلة، وملاحظة التفاعل المباشر على المنصات.</li>
+            <li>البيانات الثانوية: دراسات سابقة، تقارير منصات إعلانية، وإحصاءات سوقية.</li>
+          </ol>
+          <p>أمثلة على أدوات جمع: <code class="k">Google Forms</code> لجمع آراء الجمهور، وملفات CSV لتجميع نتائح الحملات وتحليلها باستخدام Python أو Excel.</p>
+        </div>
+      </details>
+
+      <!-- 14 Analysis -->
+      <details id="analysis">
+        <summary>أساليب التحليل وقياس الفاعلية</summary>
+        <div class="section-body">
+          <p>التحليل يجمع بين الكمي والنوعي: التحليل الإحصائي لمقاييس CTR وEngagement وConversion، والتحليل الموضوعي لمقابلات المعلنين والمستخدمين. كما نعتمد على التصور البياني عبر heatmaps ولوحات تفاعلية لقراءة النتائج.</p>
+          <p>مقاييس مقترحة: <strong>Engagement Rate, CTR, Conversion Rate, Reach, Sentiment Analysis, Time on Content</strong>.</p>
+        </div>
+      </details>
+
+      <!-- 15 Results & Recommendations -->
+      <details id="results">
+        <summary>النتائج المتوقعة والتوصيات</summary>
+        <div class="section-body">
+          <p>التطبيق العملي للأدوات المقترحة يتوقع أن يؤدي إلى:</p>
+          <ul class="check">
+            <li>زيادة معدلات التفاعل والنقر بنسبة ملحوظة.</li>
+            <li>تحسين ذاكرة العلامة التجارية لدى الجمهور.</li>
+            <li>تقليل زمن التحويل من مشاهدة إلى اتخاذ إجراء.</li>
+            <li>توفير موارد ووقت للمعلنين عبر قوالب جاهزة وأتمتة ذكية.</li>
+          </ul>
+          <p>توصيات سريعة: دمج اختبارات A/B كجزء ثابت من سير العمل، الاستثمار في صور أصلية، واعتماد معايير قياس واضحة قبل وبعد أي تعديل.</p>
+        </div>
+      </details>
+
+      <!-- 16 Implementation Checklist -->
+      <details>
+        <summary>قائمة تنفيذية تطبيقية (يمكن طباعتها)</summary>
+        <div class="section-body">
+          <ol>
+            <li>تحديد هدف الحملة (وعي / تفاعل / تحويل).</li>
+            <li>إنشاء قالب إعلان متوافق مع المنصة.</li>
+
+
+
+
+
+
+
+
+
+
+
+            <li>كتابة عنوان واضح وفائدة مباشرة.</li>
+            <li>اختيار صور أصلية أو لقطات واقعية.</li>
+            <li>إجراء اختبار A/B وحساب مؤشرات الأداء.</li>
+            <li>تحسين النسخة الفائزة وتوسيع الميزانية تدريجيًا.</li>
+          </ol>
+          <p class="small">نقطة احترافية: احتفظ بمكتبة لكل قالب وفئة حملة لتسريع الإطلاقات المستقبلية.</p>
+        </div>
+      </details>
+
+      
+
+      <!-- 17 Google Form - Page feedback -->
+      <details>
+        <summary>استبيان تقييم هذه الصفحة (مضمّن)</summary>
+        <div class="section-body">
+          <p>هل أعجبتك الصفحة؟ ما الذي يمكن تحسينه؟ شاركنا رأيك القصير هنا:</p>
+          <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfFnwtrhIUe1MV1C332tv2ID9dCEVpo1DFuKuOwJEfYNUmqPw/viewform?embedded=true" loading="lazy" title="استبيان تقييم الصفحة"></iframe>
+        </div>
+      </details>
+
+
+      <!-- 18 Google Form - Service (embedded) -->
+       <details>
+        <summary>استبيان عن خدمة تصميم الإعلانات على خمسات (مضمّن)</summary>
+        <div class="section-body">
+            <p>شاركنا رأيك حول خدمة تصميم الإعلانات التي سنقدمها على خمسات — إجاباتك تساعدنا على تحسين الخدمة وتكييفها لاحتياجاتك.</p>
+            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdcGrwb1MqiyOmt33CMJAac32XV5v0MTUTV6Ut05ecIc0s_lQ/viewform?embedded=true" loading="lazy" title="استبيان خدمة خمسات"></iframe>
+        </div>
+    </details>
+
+
+      <!-- 19 Contact -->
+      <details>
+        <summary>تواصل معنا واطلب الخدمة</summary>
+        <div class="section-body">
+          <p>إذا رغبت بتطبيق هذه النصائح عمليًا أو طلب خدمة تصميم إعلانات احترافية، أرسل لنا ملخصًا للمشروع (الهدف، الميزانية، المنصة المفضلة) عبر البريد التالي:</p>
+          <p><a href="mailto:alkawthar1for2prof3ads@gmail.com" style="color:var(--brown);font-weight:800;text-decoration:none">alkawthar1for2prof3ads@gmail.com</a></p>
+          <p class="small">نحن نقدم باقة تصميم متكاملة: تحليل الجمهور، تصميم نسختين للاختبار، تنفيذ A/B، وتقرير نتائج شامل.</p>
+        </div>
+      </details>
+
+    </div>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+      <div style="margin-bottom:8px">© 2025 جميع الحقوق محفوظة — منصة الكوثر</div>
+      <div style="text-align:right;max-width:1000px;margin:0 auto">
+
+        <!--شطب
+        <strong>اللوازم المطلوبة لتكون الحملة موافقة للمعايير العالمية:</strong>
+        <ul class="small" style="text-align:right;margin:8px 0 0 0;padding-right:18px">
+          <li>تشغيل الموقع عبر HTTPS (TLS) وتأمين الاتصال مع واجهات التحليل.</li>
+          <li>الالتزام بمعايير الوصول (WCAG): نص بديل للصور، استخدام ARIA للواجهات التفاعلية.</li>
+          <li>سياسة خصوصية واضحة، والحصول على موافقة المستخدم عند جمع البيانات الشخصية.</li>
+          <li>تصميم متجاوب Mobile-first وسرعة تحميل محسّنة.</li>
+          <li>تهيئة SEO أساسية: علامات وصفية، عناوين منسقة، وروابط صديقة.</li>
+          <li>آليات قياس واضحة وواجهات لوحة تحكم لقراءة نتائج A/B.</li>
+        </ul>
+      </div>
+      <div class="small" style="margin-top:10px;color:var(--muted)">
+        هذا المحتوى مُستخرج ومُنظّم من ملف مشروعك التطبيقي حتى الوحدة الثالثة، وصيغ ليكون قابلاً للعرض في صفحة واحدة طويلة قابلة للتمرير، مع أقسام قابلة للطي، أمثلة بصرية، واستبيانين مضمّنين.
+        -->
+    </div>
+    </footer>
+
+  </div>
+</body>
+</html>
+
+
+
